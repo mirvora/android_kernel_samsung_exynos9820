@@ -7,11 +7,11 @@ https://source.android.com/docs/setup/start/requirements
 * The `libarchive-tools` package is also necessary to patch the toolchain.
 * The `ccache` package is necessary if you wish to build with CCache (Quicker subsequest builds)
 
-2. Clone repository with submodules (for backslashxx KernelSU):
+2. Clone repository with submodules (for RexxSU KernelSU):
 
 ```git clone --recurse-submodules https://github.com/mirvora/android_kernel_samsung_exynos9820.git```
 
-3. Build for your device (with backslashxx KernelSU):
+3. Build for your device (with RexxSU KernelSU):
 
 ```./build.sh -m beyond1lte -k y```
 
